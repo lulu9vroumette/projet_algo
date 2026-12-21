@@ -54,4 +54,8 @@ public class Rectangle {
         System.out.println("Périmètre : " + this.calc_perimetre());
         System.out.println("Surface : " + this.calc_surface());
     }
+    // Indique si le rectangle est un carré (longueur égale à la largeur)
+    public boolean estCarre() {
+        return Float.compare(this.longueur, this.largeur) == 0;
+    }
 }
